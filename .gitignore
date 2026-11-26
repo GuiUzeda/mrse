@@ -1,0 +1,28 @@
+# Local PCB / laser-case generation scripts (kept out of public git history)
+local_gen/
+
+# KiCad temporary, lock, backup, and user-state files
+*.lck
+~*.lck
+*.kicad_prl
+*-backups/
+hardware_kicad/.history/
+hardware_kicad/fp-info-cache
+*.dsn
+*.ses
+*.rpt
+
+# Software / firmware & circuit simulation files (kept out of hardware repo for now)
+sketch_oct24a/
+*.sim2
+
+# Arduino / ESP32 build outputs
+*.elf
+*.bin
+*.hex
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

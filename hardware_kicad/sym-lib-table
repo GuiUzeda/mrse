@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "morse_trainer")(type "KiCad")(uri "${KIPRJMOD}/morse_trainer.kicad_sym")(options "")(descr "Morse Trainer ESP32-C6 local symbols"))
+)
