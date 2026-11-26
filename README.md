@@ -2,7 +2,8 @@
 
 **MRSE** (`-- .-. ... .`) is a compact, open-source pocket Morse code trainer built around a **Matte Black `66 × 60 mm` 2-layer PCB (`Rev 5.0`)**, a **39+1 LED Butterfly Morse Tree**, **3× Kailh Choc V1 hot-swap keys**, a **0.91" OLED display**, an **onboard single-USB-C `TP4054` LiPo charger**, a **laser-engraved clear acrylic + Stealth Black M2 sandwich case**, and a **compact 3.0 mm MDF telescoping storage box**.
 
-> **Status:** Hardware, clear acrylic case, and 3.0 mm MDF storage box are **Rev 5.0 finalized & verified** (`0` ERC / `0` DRC / `12/12` fab checks PASS). Firmware is kept separate for now and will be added in a future release.
+> [!NOTE]
+> **Hardware Ready · Firmware Coming Soon:** The `Rev 5.0` PCB (`0` ERC / `0` DRC / `12/12` fab checks PASS), clear acrylic sandwich case, and `3.0 mm` MDF storage box are complete and ready to fabricate. **Firmware & software are currently in development and will be published here soon!**
 
 <p align="center">
   <img src="docs/renders/mrse_turntable_explode.gif" alt="MRSE 360° Rotating & 16-Tier Exploding 3D CAD Animation" width="72%" />
